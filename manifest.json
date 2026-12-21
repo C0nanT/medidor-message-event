@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Medidor de acessos a MessageEvent.data",
+  "version": "1.0.0",
+  "description": "Diagnóstico de desempenho: conta quantas vezes a página lê MessageEvent.data. Não lê, guarda nem envia o conteúdo das mensagens.",
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["medidor.js"],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": false
+    }
+  ]
+}
